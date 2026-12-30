@@ -27,10 +27,10 @@ Open the local address shown by Streamlit, normally http://localhost:8501.
 The app is compatible with Streamlit Community Cloud:
 1. Open https://share.streamlit.io/ and sign in with GitHub.
 2. Select repository `g11553475-hub/Fake-news-detection-project`, branch `main`.
-3. Set the main app file to `new project/app.py`.
+3. Set the main app file to `app.py` (the repository-root launcher added for cloud deployment).
 4. Deploy.
 
-**Model requirement:** The repository does not include the trained `models/news_model.joblib` artifact or the news dataset. The public interface can start without the model, but prediction remains disabled until you train the model locally and add `new project/models/news_model.joblib` to the repository. Do not upload private data. GitHub file upload has size limits; if the model is too large, use a suitable model-artifact hosting method and configure a verified download.
+**Model requirement:** The repository does not include the trained `new project/models/news_model.joblib` artifact or the news dataset. The public interface can start without the model, but prediction remains disabled until you train the model locally and add `new project/models/news_model.joblib` to the repository. Do not upload private data. GitHub file upload has size limits; if the model is too large, use a suitable model-artifact hosting method and configure a verified download.
 
 ## Features
 - Custom midnight-navy, electric-teal and coral interface
