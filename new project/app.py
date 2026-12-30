@@ -62,6 +62,7 @@ with st.sidebar:
     </div>
     """, unsafe_allow_html=True)
     page = st.radio("WORKSPACE", ["Overview", "Analyze a story", "Analysis history", "About Verity"], label_visibility="visible")
+    page = st.session_state.pop("nav_override", page)
     st.markdown("---")
     if model:
         st.success("ML model is ready")
